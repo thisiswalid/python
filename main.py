@@ -6,3 +6,4 @@ x = "Walid"
 y = 26
 
 my_function(x, y)
+
