@@ -5,6 +5,8 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a98dd9e6-1a28-434c-8528-2da858f32367" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/problem solve/prblem_2.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/problem solve/problem_3.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -67,7 +69,9 @@
     "Python.pass_generator.executor": "Run",
     "Python.pass_generator_1.executor": "Run",
     "Python.practice_list.executor": "Run",
+    "Python.prblem_2.executor": "Run",
     "Python.problem_1.executor": "Run",
+    "Python.problem_3.executor": "Run",
     "Python.range.executor": "Run",
     "Python.returing.executor": "Run",
     "Python.slicing_and_copying.executor": "Run",
@@ -97,9 +101,11 @@
 }]]></component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\walid\OneDrive\Desktop\works\Python" />
       <recent name="C:\Users\walid\OneDrive\Desktop\html\Python" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\walid\OneDrive\Desktop\works\Python\problem solve" />
       <recent name="C:\Users\walid\OneDrive\Desktop\html\Python\project\src\project" />
       <recent name="C:\Users\walid\OneDrive\Desktop\html\Python\project" />
     </key>
