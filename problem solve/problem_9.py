@@ -19,4 +19,3 @@ for ch in word:
     else:
         result += ")"
 
-print(result)

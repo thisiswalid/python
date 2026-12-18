@@ -5,7 +5,9 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="a98dd9e6-1a28-434c-8528-2da858f32367" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/problem_9.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/problem solve/problem_10.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/problem_9.py" beforeDir="false" afterPath="$PROJECT_DIR$/problem solve/problem_9.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -69,12 +71,14 @@
     "Python.practice_list.executor": "Run",
     "Python.prblem_2.executor": "Run",
     "Python.problem_1.executor": "Run",
+    "Python.problem_10.executor": "Run",
     "Python.problem_3.executor": "Run",
     "Python.problem_4.executor": "Run",
     "Python.problem_5.executor": "Run",
     "Python.problem_6.executor": "Run",
     "Python.problem_7.executor": "Run",
     "Python.problem_8.executor": "Run",
+    "Python.problem_9.executor": "Run",
     "Python.range.executor": "Run",
     "Python.returing.executor": "Run",
     "Python.slicing_and_copying.executor": "Run",
@@ -109,6 +113,7 @@
       <recent name="C:\Users\walid\OneDrive\Desktop\html\Python" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\All files\Works\Python\problem solve" />
       <recent name="C:\Users\walid\OneDrive\Desktop\works\Python\problem solve" />
       <recent name="C:\Users\walid\OneDrive\Desktop\html\Python\project\src\project" />
       <recent name="C:\Users\walid\OneDrive\Desktop\html\Python\project" />
