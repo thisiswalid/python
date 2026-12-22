@@ -5,3 +5,7 @@ def get_middle(s):
     else:
         return s[mid - 1:mid + 1]
 print(get_middle("test"))
+
+
+
+
